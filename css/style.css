@@ -11,7 +11,7 @@ a {
 main {
     min-height: 100vh;
 }
-.tab-highlight {
+.orange-bg {
     background-color: rgb(205, 145, 53);
 }
 /* General Styles */
@@ -90,6 +90,8 @@ section .text-container p{
 
  #body-container .text-container {
      width: 45%;
+     display: flex;
+     flex-direction: column;
  }
 .img-container {
     width: 40%;
@@ -97,4 +99,14 @@ section .text-container p{
 .img-container img {
     width: 100%;
     -webkit-box-reflect: below -70% linear-gradient(to bottom, rgba(0,0,0,0.0), rgba(0, 0, 0, 0.493));;
+}
+
+button {
+    margin-top: 5%;
+    width: 20%;
+    height: 4vh;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    font-weight: 600;
 }
